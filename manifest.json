@@ -1,0 +1,44 @@
+{
+  "manifest_version": 2,
+  "name": "Mail Copy",
+  "version": "1.0.0",
+  "description": "メール情報をワンクリックでクリップボードにコピー",
+  "author": "sou1ka",
+  "icons": {
+    "48": "icons/icon.svg",
+    "96": "icons/icon.svg"
+  },
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "mail-copy@mail-copy.example",
+      "strict_min_version": "115.0"
+    }
+  },
+
+  "permissions": [
+    "messagesRead",
+    "messagesModify",
+    "clipboardWrite",
+    "storage"
+  ],
+
+  "background": {
+    "scripts": ["background.js"]
+  },
+
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": false
+  },
+
+  "browser_action": {
+    "default_title": "Mail Copy 設定",
+    "default_icon": "icons/icon.svg"
+  },
+
+  "message_display_action": {
+    "default_title": "メール情報をコピー",
+    "default_icon": "icons/icon.svg"
+  }
+}
