@@ -11,8 +11,9 @@
 
   "browser_specific_settings": {
     "gecko": {
-      "id": "mail-copy@mail-copy.example",
-      "strict_min_version": "115.0"
+      "id": "mail-copy@sou1ka.plasmasphere.net",
+      "strict_min_version": "115.0",
+      "update_url": ""http://www.plasmasphere.net/archives/mailcopy/updates.json"
     }
   },
 
